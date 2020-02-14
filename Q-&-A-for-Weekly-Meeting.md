@@ -1,2 +1,2 @@
 > Meeting date: 02/13/2020
-1. If Singularity is used on Satori, how can we say the AI workflows are running on the bare-metal system? And what's the meaning of comparing the performance metrics for AI workflows between Satori and OpenShift?
+1. If Singularity is used on Satori, how can we say the AI workflows are running on the bare-metal system? And what's the meaning of comparing the performance metrics for AI workflows between Satori and OpenShift if we use Singularity?

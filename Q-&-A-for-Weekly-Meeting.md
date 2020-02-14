@@ -3,5 +3,5 @@
 2. About the evaluation to compare two systems, what metrics will be our evaluation requirement? For example, power usage, cost and training speed.
 3. How to get access to the cost (be it; power, commercial deployment relation, etc.) from MIT Satori?
 4. How can we limit the resources (e.g. CPU MIPS, CPU cores, memory size, GPU resources, etc.) for an AI program on Satori?
-5. Can not figure out why there are no logs generated after finishing the BigGAN workflow on Satori. (Jing & Shubham)
+5. Can not figure out why no logs generated after finishing the BigGAN workflow on Satori. (Jing & Shubham)
 6. Can we use the GPU resources for AI workflows on OpenShift containers? If we can, is there any documentation for it?

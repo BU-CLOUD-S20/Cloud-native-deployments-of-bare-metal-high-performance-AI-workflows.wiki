@@ -1,3 +1,4 @@
-> Meeting date: 02/13/2020
+> Meeting date: 02/14/2020
 1. If Singularity is used on Satori, how can we say the AI workflows are running on the bare-metal system? And what's the meaning of comparing the performance metrics for AI workflows between Satori and OpenShift if we use Singularity?
 2. About the evaluation to compare two systems, what metrics will be our evaluation requirement? For example, the code deploying time, data reading time, electricity consumption, cost and training speed. And do we have an interface to get the experiment logs?
+3. How to get access to the cost (be it; power, commercial deployment relation, etc.) from MIT satori?

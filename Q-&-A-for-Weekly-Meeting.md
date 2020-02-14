@@ -3,3 +3,4 @@
 2. About the evaluation to compare two systems, what metrics will be our evaluation requirement? For example, power usage, cost and training speed.
 3. How to get access to the cost (be it; power, commercial deployment relation, etc.) from MIT Satori?
 4. How can we limit the resources (e.g. CPU MIPS, CPU cores, memory size, GPU resources, etc.) for an AI program on Satori?
+5. Can not figure out why there are no logs generated after finishing the BigGAN workflow on Satori. (Jing & Shubham)

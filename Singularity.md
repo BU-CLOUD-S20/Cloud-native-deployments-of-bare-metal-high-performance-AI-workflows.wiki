@@ -1,6 +1,3 @@
-Singularity
----
-
 ## What is Singularity?
 
 `Singularity` is a containerization tool similar to `Docker`, but it works better for High-Performance Clusters (HPCs).

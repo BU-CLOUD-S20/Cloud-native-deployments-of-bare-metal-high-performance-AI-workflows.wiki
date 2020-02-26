@@ -13,7 +13,7 @@ Let's say we want to use `Docker` images
 1. Pull an image from DockerHub with `singularity pull docker://[user-name]/[repo-name]:[tag]`.
 2. `Singularity` will create an image file based on the image you pulled just now. Let's say you pulled `centos7:latest`, and you can find a file named `centos.sif` in your working directory.
 3. Then we can run an interactive container base on the image we pulled by `singularity shell centos7.sif`
-4. Then `Singularity` will bind your home directory to that container automatically (you can also bind more paths if you want).
+4. Then `Singularity` will bind your `home directory` to that container automatically (you can also bind more paths if you want).
 4. That's it.
 
 ## Why our project may need Singularity?
